@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Discover CSE Specializations</title>
+    <style>
+        * {
+          margin: 0;
+          padding: 0;
+          box-sizing: border-box;
+        }
+
+        body {
+          font-family: 'Poppins', sans-serif;
+          background-color: #e8eefa;
+          background-image: linear-gradient(#ffffff, #e8eefa);
+          color: #333;
+        }
+
+        header {
+          padding: 20px;
+          text-align: left;
+          background-color: #fff;
+          box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .logo {
+          font-size: 2.2rem;
+          font-weight: 600;
+          color: #1e487e;
+        }
+
+        main {
+          padding: 40px;
+          text-align: center;
+        }
+
+        h1 {
+          font-size: 2.5rem;
+          margin-bottom: 40px;
+          color: #222;
+          font-weight: 550;
+        }
+
+        .specializations {
+          display: grid;
+          grid-template-columns: repeat(4, 1fr);
+          gap: 20px;
+          justify-content: center;
+          margin: 0 auto;
+          max-width: 1200px;
+        }
+
+        @media (max-width: 1000px) {
+          .specializations {
+            grid-template-columns: repeat(3, 1fr);
+            max-width: 900px;
+          }
+        }
+
+        @media (max-width: 768px) {
+          .specializations {
+            grid-template-columns: repeat(2, 1fr);
+            max-width: 600px;
+          }
+        }
+
+        @media (max-width: 480px) {
+          .specializations {
+            grid-template-columns: 1fr;
+            max-width: 100%;
+          }
+        }
+
+        .specialization-card {
+          background-color: #fff;
+          border-radius: 15px;
+          width: 100%;
+          height: auto;
+          padding: 20px;
+          box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+          text-align: center;
+          transition: all 0.3s ease;
+          overflow: hidden;
+          position: relative;
+        }
+
+        .specialization-card:hover {
+          transform: scale(1.05);
+          z-index: 10;
+          box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        .specialization-card img {
+          width: 50px;
+          height: 50px;
+          margin-bottom: 15px;
+        }
+
+        .specialization-card h3 {
+          font-size: 1.2rem;
+          margin-bottom: 10px;
+          color: #333;
+        }
+
+        .specialization-card .brief {
+          font-size: 0.9rem;
+          color: #777;
+        }
+
+        .specialization-card .details {
+          margin-top: 10px;
+          opacity: 0;
+          max-height: 0;
+          overflow: hidden;
+          transition: opacity 0.4s ease, max-height 0.4s ease;
+          font-size: 0.85rem;
+          color: #555;
+        }
+
+        .specialization-card:hover .details {
+          opacity: 1;
+          max-height: 300px;
+        }
+
+        .take-test-btn {
+          display: inline-block;
+          background-color: #1e487e;
+          color: #fff;
+          padding: 15px 40px;
+          border-radius: 25px;
+          font-size: 1rem;
+          font-weight: 600;
+          text-align: center;
+          cursor: pointer;
+          text-decoration: none;
+          transition: background-color 0.3s ease;
+          margin-top: 40px;
+        }
+
+        .take-test-btn:hover {
+          background-color: #84b2ef;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">SpeciWise</div>
+</header>
+
+<main>
+    <h1>Discover CSE Specializations</h1>
+    <div class="specializations">
+
+        <div class="specialization-card">
+            <img src="lap.png" alt="Core Computer Science" />
+            <h3>Core Computer Science</h3>
+            <p class="brief">General CSE principles & problem-solving.</p>
+            <div class="details">
+                <p>This specialization covers algorithms, data structures, programming paradigms, OS, and systems programming—forming the backbone of all computing disciplines.</p>
+            </div>
+        </div>
+
+        <div class="specialization-card">
+            <img src="clo.png" alt="Cloud Computing" />
+            <h3>Cloud Computing</h3>
+            <p class="brief">Managing virtual resources & cloud infrastructure.</p>
+            <div class="details">
+                <p>Learn to design, deploy, and manage scalable cloud-based systems using platforms like AWS, Azure, or Google Cloud. Focus is on virtualization, containerization, and DevOps tools.</p>
+            </div>
+        </div>
+
+        <div class="specialization-card">
+            <img src="gra.jpg" alt="Big Data & Cloud Computing" />
+            <h3>Big Data & Cloud Computing</h3>
+            <p class="brief">Handling massive datasets on the cloud.</p>
+            <div class="details">
+                <p>This specialization merges cloud computing skills with big data tools like Hadoop, Spark, and NoSQL databases to handle large-scale, distributed data processing and analytics.</p>
+            </div>
+        </div>
+
+        <div class="specialization-card">
+            <img src="robo.jpg" alt="AI & Analytics" />
+            <h3>Artificial Intelligence & Analytics</h3>
+            <p class="brief">Machine learning, data analysis & predictions.</p>
+            <div class="details">
+                <p>Learn to build intelligent systems using machine learning, neural networks, and statistical models. Emphasis is placed on data preprocessing, model building, and decision systems.</p>
+            </div>
+        </div>
+
+        <div class="specialization-card">
+            <img src="thun.png" alt="AI & Edge Computing" />
+            <h3>AI & Edge Computing</h3>
+            <p class="brief">AI in real-time & low-latency environments.</p>
+            <div class="details">
+                <p>Design and deploy AI models that operate on edge devices with limited compute power, such as IoT sensors, mobile phones, and embedded systems—crucial for real-time AI applications.</p>
+            </div>
+        </div>
+
+        <div class="specialization-card">
+            <img src="cyv.png" alt="Cybersecurity" />
+            <h3>Cybersecurity</h3>
+            <p class="brief">Protecting digital systems & networks.</p>
+            <div class="details">
+                <p>This field focuses on cryptography, ethical hacking, network security, and secure coding practices to defend systems from cyber threats and ensure data integrity and privacy.</p>
+            </div>
+        </div>
+
+        <div class="specialization-card">
+            <img src="blo.png" alt="Blockchain" />
+            <h3>Blockchain</h3>
+            <p class="brief">Secure, decentralized transactions & applications.</p>
+            <div class="details">
+                <p>Study the technology behind cryptocurrencies, smart contracts, and decentralized applications (dApps). Topics include consensus algorithms, cryptographic hashing, and blockchain security.</p>
+            </div>
+        </div>
+
+    </div>
+
+    <a href="test.html" class="take-test-btn">Take Your Test</a>
+</main>
+
+</body>
+</html>

@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SpeciWise - CSE Specialization Guide</title>
+    <style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #e8eefa;
+    background-image: linear-gradient(#ffffff,#e8eefa);
+    color: #333;
+    position: relative; 
+    min-height: 100vh; 
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 3rem;
+    background-color: #fff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+    font-size: 2.2rem;
+    font-weight: 600;
+    color: #1e487e;
+}
+
+.signup-btn {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    background-color: #fdfcfc;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    padding: 0.5rem 1rem;
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+
+.signup-btn .arrow {
+    font-size: 1.2rem;
+}
+
+.signup-btn:hover {
+    background-color: #f0f0f0;
+}
+
+.hero-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 3rem 5rem;
+    max-width: 2000px;
+    margin: 0 auto;
+    position: relative; 
+    min-height: 500px; 
+}
+
+.text-content {
+    max-width: 50%;
+    text-align:left;
+}
+
+.label {
+    display: inline-block;
+    background-color: #ffffff;
+    padding: 0.3rem 1rem;
+    border-radius: 20px;
+    font-size: 1.9rem;
+    font-weight: 600;
+    color: #000000;
+    margin-bottom: 1rem;
+    white-space: nowrap; 
+}
+
+h1 {
+    font-size: 3.5rem;
+    font-weight: 600;
+    line-height: 1;
+    margin-bottom: 1rem;
+}
+
+h1 span {
+    color: #1e487e;
+}
+
+h1 .highlight {
+    color: #1e487e; 
+}
+
+p {
+    font-size: 1.4rem;
+    color: #000000;
+    margin-bottom: 2rem;
+    line-height: 1.6;
+}
+
+.explore-btn {
+    background-color: #1e487e;
+    color: #fff;
+    padding: 1rem 2rem;
+    border: none;
+    border-radius: 25px;
+    font-size: 1.2rem;
+    font-weight: 600;
+    cursor: pointer;
+    position: absolute; 
+    bottom: 20px; 
+    left: 50%; 
+    transform: translateX(-50%);
+    text-decoration: none;
+    position: fixed;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.explore-btn:hover {
+    background-color: #84b2ef;
+}
+
+
+.image-content {
+    max-width: 40%;
+}
+
+.image-content img {
+    width: 100%;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    background-color: #fff; 
+}
+
+
+@media (max-width: 768px) {
+    .hero-section {
+        flex-direction: column;
+        text-align: center;
+        padding: 2rem;
+    }
+
+    .text-content {
+        max-width: 100%;
+        margin-bottom: 2rem;
+    }
+
+    .image-content {
+        max-width: 80%;
+    }
+
+    .explore-btn {
+        bottom: 15px;
+    }
+    
+}
+</style>
+    
+</head>
+<body>
+    <header>
+        <div class="logo">SpeciWise</div>
+        
+        <a href="signin.html" class="signup-btn"> Sign in 
+       
+        </a>
+    </header>
+    <main>
+        <div class="hero-section">
+            <div class="text-content">
+                <span class="label">Computer Science Specialization Guide</span>
+                <h1>FIND YOUR PERFECT <br> <span class="highlight">CSE SPECIALIZATION</span></h1>
+                <p>SpeciWise helps you discover the computer science specialization that aligns with your interests, skills, and career aspirations through a personalized assessment.</p>
+            </div>
+            <div class="image-content">
+                <img src="lala.jpg" alt="Person working on laptop">
+            </div>
+            <a href="discover.html" class="explore-btn"> Explore specializations </a>
+        </div>
+    </main>
+    
+</body>
+</html>

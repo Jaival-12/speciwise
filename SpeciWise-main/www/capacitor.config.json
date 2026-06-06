@@ -1,0 +1,10 @@
+{
+  "appId": "com.blackpearl.speciwise",
+  "appName": "speciwise",
+  "webDir": "dist",
+  "plugins": {
+    "SplashScreen": {
+      "launchAutoHide": false
+    }
+  }
+}
